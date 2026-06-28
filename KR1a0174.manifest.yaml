@@ -1,0 +1,37 @@
+canonical_identifier: bkk:krp/KR1a0174/v1
+canonical_location: https://kanripo.org/bkk/KR1a0174/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 周易李氏音一卷
+  identifiers:
+    krp: KR1a0174
+  tags:
+    kr-categories: KR1a
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR1a0174.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR1a0174_001.yaml, hash: 'sha256:e17e847e3224478126f9a11592750d5ee87d9ae93e5beab01e55611c26d17fba'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR1a0174_001.markers.yaml, hash: 'sha256:08b8a3e3add37a23ebcef085c1e1f51742b7b7c64d4a25e8e14e8971b678be92'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR1a0174_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 65
+  label: 周易上經
+  type: section
+  level: 1
+hash: sha256:86be15628b4a39ac33a5f0a818c123dadcb55beb63f5819ac3f853f954f76f49
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
