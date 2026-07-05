@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 周易上經需宴烏衍反陸德明釋文泰彙于鬼反釋文大有晳之世反又作哲字釋文引徐李賁府瓫反釋文姤誥四方古報反釋文困剛掩於範釋文井雍於鍾反釋文
-  hash: sha256:21d6afee40e7cde2cd296e450a93921e807324e954c1f691acb66ce0a607e86b
+  text: 周易上經需宴烏衍反陸德明釋文泰彙于鬼反釋文大有晳之世反又作哲字釋文引徐李賁府瓫反釋文姤誥四方古報反釋文困剛揜於範釋文井雍於鍾反釋文
+  hash: sha256:84cd37c81c193821da5f35e8393132aaf79faa1695d84ae64f37f8e67b8ddc06
   markers:
   - {type: 'tls:head', offset: 0, content: '', id: KR1a0174_CHANT_001-1a.1-h}
 metadata:
@@ -15,4 +15,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR1a0174.xml
-hash: sha256:e17e847e3224478126f9a11592750d5ee87d9ae93e5beab01e55611c26d17fba
+hash: sha256:8845146d4e5e4570814efc69df123239b2a9d7bac6af8c1519238c16a03a0f7f

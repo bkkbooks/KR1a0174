@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1a0174_001.yaml, hash: 'sha256:e17e847e3224478126f9a11592750d5ee87d9ae93e5beab01e55611c26d17fba'}
+  - {seq: 1, filename: KR1a0174_001.yaml, hash: 'sha256:8845146d4e5e4570814efc69df123239b2a9d7bac6af8c1519238c16a03a0f7f'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1a0174_001.markers.yaml, hash: 'sha256:08b8a3e3add37a23ebcef085c1e1f51742b7b7c64d4a25e8e14e8971b678be92'}
+  - {seq: 1, role: markers, filename: assets/KR1a0174_001.markers.yaml, hash: 'sha256:67eabc47d338ba94f2c61ddb7378ea1f8f0462d57c1da58d8841fce1ee4e1fa9'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,7 +31,4 @@ table_of_contents:
   label: 周易上經
   type: section
   level: 1
-hash: sha256:86be15628b4a39ac33a5f0a818c123dadcb55beb63f5819ac3f853f954f76f49
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:4f16431e696719b2ef6edbfe0ed91c5dbc6681107304fe7f217c6d37224e11f0
