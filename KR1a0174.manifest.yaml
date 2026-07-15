@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR1a0174/v1
 canonical_location: https://kanripo.org/bkk/KR1a0174/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 周易李氏音一卷
   identifiers:
@@ -17,9 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 1, filename: KR1a0174_001.yaml, hash: 'sha256:8845146d4e5e4570814efc69df123239b2a9d7bac6af8c1519238c16a03a0f7f'}
+  - {seq: 1, filename: KR1a0174_001.yaml, hash: 'sha256:e17e847e3224478126f9a11592750d5ee87d9ae93e5beab01e55611c26d17fba'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR1a0174_001.markers.yaml, hash: 'sha256:67eabc47d338ba94f2c61ddb7378ea1f8f0462d57c1da58d8841fce1ee4e1fa9'}
+  - {seq: 1, role: markers, filename: assets/KR1a0174_001.markers.yaml, hash: 'sha256:8495046527733e8c05f3b19e106c8d2c97b47daf3789191c7704c9ea6209bc80'}
 table_of_contents:
 - ref:
     seq: 1
@@ -31,4 +31,7 @@ table_of_contents:
   label: 周易上經
   type: section
   level: 1
-hash: sha256:4f16431e696719b2ef6edbfe0ed91c5dbc6681107304fe7f217c6d37224e11f0
+hash: sha256:0501897989fff88a30d6e6ffd8120b9a96062f3aecfaf6346b0639e93f5ef1ce
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
